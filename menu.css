@@ -1,0 +1,69 @@
+/* Mode clair par défaut */
+
+body {
+  background: white;
+  color: black;
+}
+
+/* Couleur du bouton en mode "dark" */
+
+.dark {
+  background: #111;
+  color: white;
+}
+
+/* Mieux voir le bouton */
+
+#darkBotton {
+  background: #111;
+  color: white;
+  border: none;
+  margin: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Couleur du bouton en mode "claire" */
+
+.dark #darkBotton {
+  background: white;
+  color: black;
+}
+
+/* Style général */
+
+body {
+  font-family: Arial;
+}
+
+/* Menu latéral */
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100vh;
+  background-color: #222;
+  color: white;
+  padding: 20px;
+
+  /* Menu caché au départ */
+
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+
+/* Le menu s'affiche */
+
+.menu.open {
+  transform: translateX(0);
+}
+
+/* Bouton burger */
+
+#burgerBotton {
+  font-size: 20px;
+  margin: 20px;
+  cursor: pointer;
+}
